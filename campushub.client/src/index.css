@@ -1,0 +1,225 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f6f9;
+    color: #222;
+}
+
+.navbar {
+    background: #1f3a5f;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+    .navbar h1 {
+        color: white;
+        font-size: 20px;
+        margin: 0 24px 0 0;
+        padding: 14px 0;
+    }
+
+    .navbar a {
+        color: #cfd8e6;
+        text-decoration: none;
+        padding: 17px 14px 14px;
+        border-bottom: 3px solid transparent;
+    }
+
+        .navbar a.active {
+            color: white;
+            border-bottom-color: #4da3ff;
+        }
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+th,
+td {
+    padding: 10px 14px;
+    text-align: left;
+    border-bottom: 1px solid #e3e7ee;
+}
+
+th {
+    background: #eef2f8;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+    .card .num {
+        font-size: 34px;
+        font-weight: bold;
+        color: #1f3a5f;
+    }
+
+.error {
+    color: #c00;
+}
+.navbar {
+    flex-wrap: wrap;
+}
+
+.form {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+    max-width: 520px;
+}
+
+    .form label {
+        display: block;
+        margin-bottom: 14px;
+        font-weight: 600;
+        font-size: 14px;
+    }
+
+    .form input,
+    .form select {
+        display: block;
+        width: 100%;
+        padding: 8px 10px;
+        margin-top: 6px;
+        border: 1px solid #c8d0dc;
+        border-radius: 4px;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+
+    .form button {
+        background: #1f3a5f;
+        color: white;
+        border: none;
+        padding: 10px 22px;
+        border-radius: 4px;
+        font-size: 15px;
+        cursor: pointer;
+    }
+
+        .form button:disabled {
+            opacity: 0.6;
+            cursor: default;
+        }
+
+.msg {
+    padding: 10px 14px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+    max-width: 520px;
+}
+
+    .msg.success {
+        background: #e6f6ea;
+        color: #1d6b32;
+        border: 1px solid #b7e1c1;
+    }
+
+    .msg.error {
+        background: #fdeaea;
+        color: #a11;
+        border: 1px solid #f0bcbc;
+    }
+
+.navbar .spacer {
+    flex: 1;
+}
+
+.navbar .user {
+    color: #cfd8e6;
+    font-size: 14px;
+    margin-right: 12px;
+}
+
+.navbar .logout {
+    background: transparent;
+    color: white;
+    border: 1px solid #5d7aa3;
+    padding: 6px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+    .navbar .logout:hover {
+        background: #2c4d7c;
+    }
+
+.login-wrap {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-box {
+    background: white;
+    padding: 32px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    width: 340px;
+}
+
+    .login-box h1 {
+        margin: 0;
+        color: #1f3a5f;
+    }
+
+    .login-box p {
+        margin: 4px 0 20px;
+        color: #667;
+    }
+
+    .login-box label {
+        display: block;
+        margin-bottom: 14px;
+        font-weight: 600;
+        font-size: 14px;
+    }
+
+    .login-box input {
+        display: block;
+        width: 100%;
+        padding: 9px 10px;
+        margin-top: 6px;
+        border: 1px solid #c8d0dc;
+        border-radius: 4px;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+
+    .login-box button {
+        width: 100%;
+        background: #1f3a5f;
+        color: white;
+        border: none;
+        padding: 10px;
+        border-radius: 4px;
+        font-size: 15px;
+        cursor: pointer;
+    }
+
+        .login-box button:disabled {
+            opacity: 0.6;
+        }

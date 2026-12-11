@@ -1,0 +1,11 @@
+@CampusHub.Server_HostAddress = http://localhost:5090
+
+GET {{CampusHub.Server_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{CampusHub.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

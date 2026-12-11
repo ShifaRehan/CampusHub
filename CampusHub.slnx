@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="campushub.client/campushub.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="CampusHub.Server/CampusHub.Server.csproj" />
+</Solution>
